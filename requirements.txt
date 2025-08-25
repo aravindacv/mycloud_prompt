@@ -1,0 +1,10 @@
+streamlit
+pandas
+matplotlib
+wordcloud
+python-docx
+python-pptx
+pdfplumber
+openpyxl
+xlrd
+chardet
